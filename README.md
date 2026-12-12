@@ -12,3 +12,5 @@
 | [garden-baserate](https://github.com/yimeng2026/garden-baserate) | 基率披露强制 |
 
 **完整目录**：[garden-index](https://github.com/yimeng2026/garden-index)
+
+| [garden-cea](https://github.com/yimeng2026/garden-cea) | 产能/成本预测主张的应用域（须过本线零模型） |
